@@ -1,4 +1,4 @@
-# bank_upload_qr
+# bank_upload_qr1
 # Bank QR Code Payment & Amount Detector 🇰🇭
 
 A lightweight, modern web application that scans or accepts uploads of standard bank payment QR codes (such as **Bakong, ABA KHQR, and general EMVCo QR standards**), automatically decodes the payload, extracts payment information, and pre-fills the amount field.
